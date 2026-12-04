@@ -1,0 +1,25 @@
+# ---- PRIVACY: your real financial data must never be committed ----
+data/
+*.db
+*.sqlite
+*.sqlite3
+# Block every PDF / CSV / spreadsheet anywhere in the repo...
+*.pdf
+*.csv
+*.xlsx
+*.xls
+*.ofx
+*.qfx
+# ...except the made-up sample files that ship with the project
+!sample-data/**/*.pdf
+!sample-data/**/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Mac
+.DS_Store
