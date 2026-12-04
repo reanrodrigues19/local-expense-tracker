@@ -1,0 +1,9 @@
+LOCAL EXPENSE TRACKER
+
+1. Double-click index.html. It opens in your web browser.
+2. That's it. No install, no account, no internet needed.
+
+Your data is saved inside this browser on this computer only.
+Use "Export backup" on the Import page now and then to keep a copy.
+
+Tip: always open it in the same browser, since each browser keeps its own data.

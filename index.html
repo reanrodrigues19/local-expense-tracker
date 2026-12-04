@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    Privacy lock: this page may load its own files and nothing else.
+    connect-src 'none' means the browser itself blocks every network request the page tries to make.
+  -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data: blob:; font-src 'self' file: data:; connect-src 'none'; worker-src 'self' file: blob:; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Local Expense Tracker</title>
+  <link rel="stylesheet" href="app/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h1><span aria-hidden="true">💸</span> Local Expense Tracker</h1>
+    <p class="lock">🔒 Runs only in this browser. Nothing is sent to the internet.</p>
+    <nav id="nav">
+      <button data-page="import">1. Import files</button>
+      <button data-page="review">2. Review &amp; re-categorize</button>
+      <button data-page="spending">3. Where my money goes</button>
+      <button data-page="subs">4. Subscriptions &amp; fees</button>
+      <button data-page="year">5. Year in review</button>
+    </nav>
+    <div id="filters" hidden>
+      <label>Period
+        <select id="period"></select>
+      </label>
+      <fieldset>
+        <legend>Accounts</legend>
+        <div id="accounts"></div>
+      </fieldset>
+    </div>
+  </aside>
+  <main id="main"></main>
+
+  <!-- pdf.js (Mozilla, Apache 2.0) reads PDF text. Loaded from this folder, not the internet. -->
+  <script src="app/vendor/pdfjs/pdf.min.js"></script>
+  <script src="app/vendor/pdfjs/pdf.worker.min.js"></script>
+  <script src="app/tracker.js"></script>
+  <script src="app/sample-data.js"></script>
+  <script src="app/app.js"></script>
+</body>
+</html>

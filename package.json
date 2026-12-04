@@ -1,0 +1,10 @@
+{
+  "name": "local-expense-tracker",
+  "private": true,
+  "description": "Private, local-only expense tracker that runs in your browser.",
+  "scripts": {
+    "test": "node --test",
+    "samples": "node scripts/embed-sample-data.mjs"
+  },
+  "license": "MIT"
+}
